@@ -1,12 +1,13 @@
 # CSL7110 Assignment – Min-Hashing and Locality Sensitive Hashing
 
-## 🎓 Overview
+## Overview
 This repository contains the implementation and analysis for the CSL7110 assignment, focusing on **Min-Hashing** and **Locality Sensitive Hashing (LSH)**.  
 The work demonstrates how approximate similarity search techniques can be applied to both **text documents** and the **MovieLens dataset**, highlighting trade-offs between accuracy and efficiency.
 
 ---
 
-## 📂 Project Structure
+## Project Structure
+
 CSL7110_Assignment/
 │── data/
 │   ├── D1.txt, D2.txt, D3.txt, D4.txt   # Sample text documents
@@ -19,7 +20,6 @@ CSL7110_Assignment/
 │── movielens_minhash.py   # Min-Hash on MovieLens dataset
 │── movielens_lsh.py       # LSH on MovieLens dataset
 │── README.md              # Project documentation
-
 ---
 
 ## ⚙️ Setup Instructions
@@ -33,7 +33,7 @@ CSL7110_Assignment/
 
 4.Download the MovieLens 100k dataset from GroupLens (grouplens.org in Bing) and copy u.data into data/movielens/.
 
-▶️ Running the Assignment (Question-wise)
+Running the Assignment (Question-wise)
 
 Q1 – K-Grams
 
